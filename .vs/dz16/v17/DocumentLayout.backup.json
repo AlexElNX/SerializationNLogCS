@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\C# Itstep\\dz16\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B79CA484-8DE6-4BAB-B20E-E28231072347}|dz16\\dz16.csproj|d:\\programming\\c# itstep\\dz16\\dz16\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B79CA484-8DE6-4BAB-B20E-E28231072347}|dz16\\dz16.csproj|solutionrelative:dz16\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B79CA484-8DE6-4BAB-B20E-E28231072347}|dz16\\dz16.csproj|d:\\programming\\c# itstep\\dz16\\dz16\\sentences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B79CA484-8DE6-4BAB-B20E-E28231072347}|dz16\\dz16.csproj|solutionrelative:dz16\\sentences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B79CA484-8DE6-4BAB-B20E-E28231072347}|dz16\\dz16.csproj|d:\\programming\\c# itstep\\dz16\\dz16\\nlog.config||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B79CA484-8DE6-4BAB-B20E-E28231072347}|dz16\\dz16.csproj|solutionrelative:dz16\\nlog.config||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "nlog.config",
+              "DocumentMoniker": "D:\\Programming\\C# Itstep\\dz16\\dz16\\nlog.config",
+              "RelativeDocumentMoniker": "dz16\\nlog.config",
+              "ToolTip": "D:\\Programming\\C# Itstep\\dz16\\dz16\\nlog.config",
+              "RelativeToolTip": "dz16\\nlog.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-27T07:38:34.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sentences.cs",
+              "DocumentMoniker": "D:\\Programming\\C# Itstep\\dz16\\dz16\\Sentences.cs",
+              "RelativeDocumentMoniker": "dz16\\Sentences.cs",
+              "ToolTip": "D:\\Programming\\C# Itstep\\dz16\\dz16\\Sentences.cs",
+              "RelativeToolTip": "dz16\\Sentences.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwEAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:01:26.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\C# Itstep\\dz16\\dz16\\Program.cs",
+              "RelativeDocumentMoniker": "dz16\\Program.cs",
+              "ToolTip": "D:\\Programming\\C# Itstep\\dz16\\dz16\\Program.cs",
+              "RelativeToolTip": "dz16\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T07:30:55.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
